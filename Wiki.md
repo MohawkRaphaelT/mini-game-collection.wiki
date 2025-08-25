@@ -6,3 +6,5 @@ TODO
 * existing assets and adding assets
 * scripts
 * inputs/controls
+
+"configuration, restrictions, templates, and scripts." in README
