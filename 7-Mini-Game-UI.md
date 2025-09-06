@@ -18,4 +18,6 @@ One that displays time as a decimal number (float) called [MiniGameManagerFloatT
 
 Only use one of these two scripts per scene.
 
-The script will listen for time events from the Mini Game Manager and update a TextMeshPro text UI item each event trigger and display the remaining time in a mini game. Before the game begins, the full amount of time set on the MiniGameManager will be shown. Once the game begins, the remaining time in seconds will be show with the `Int` timer, while the `Float` timer will display time using the specified `Format` string field on the timer script. By default, the format includes two decimal places.
+The script will listen for time events from the Mini Game Manager and update a TextMeshPro text UI item each event trigger and display the remaining time in a mini game.
+
+Before the game begins, the full amount of time set on the MiniGameManager will be shown. Once the game begins, the remaining time in seconds will be show with the `Int` timer, while the `Float` timer will display time using the specified `Format` string field on the timer script. By default, the format includes two decimal places.
