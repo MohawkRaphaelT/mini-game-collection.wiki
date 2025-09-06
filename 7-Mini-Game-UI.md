@@ -5,9 +5,12 @@ This page contains information about scripts which display key UI information du
 File: [MiniGameManagerMessageUI.cs](https://github.com/MohawkRaphaelT/mini-game-collection/blob/main/unity-project/mini-game-collection/Assets/Scripts/MiniGameManagerMessageUI.cs)
 
 The script will listen for game loop events from the Mini Game Manager and update a TextMeshPro text UI item each event trigger. The specific events are:
-- OnCountDown: UI displays "3", "2", "1", then the specified countdown message in the MiniGameManager's `CountDownStartMessage` field (value in the inspector).
-- OnGameEnd: UI displays "Finish" when time runs out.
-- OnGameWinner: UI displays which player won or if the game was a tie. If an error text displays, it means no script set the winner. One of your scripts must assign the game winner via the `MiniGameManager.Winner` property.
+## OnCountDown
+UI displays "3", "2", "1", then the specified countdown message in the MiniGameManager's `CountDownStartMessage` field (value in the inspector).
+## OnGameEnd
+UI displays "Finish" when time runs out.
+## OnGameWinner
+UI displays which player won or if the game was a tie. If an error text displays, it means no script set the winner. One of your scripts must assign the game winner via the `MiniGameManager.Winner` property.
 
 # Mini Game Manager Timer UI
 There are two timer variants.
