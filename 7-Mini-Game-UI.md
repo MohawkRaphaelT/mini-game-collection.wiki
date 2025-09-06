@@ -6,7 +6,7 @@ File: [MiniGameManagerMessageUI.cs](https://github.com/MohawkRaphaelT/mini-game-
 
 The script will listen for game loop events from the Mini Game Manager and update a TextMeshPro text UI item each event trigger. The specific events are:
 ## OnCountDown
-UI displays "3", "2", "1", then the specified countdown message in the MiniGameManager's `CountDownStartMessage` field (value in the inspector).
+UI displays "3", "2", "1", then the specified countdown message in the `MiniGameManager.CountDownStartMessage` field (value in the inspector).
 ## OnGameEnd
 UI displays "Finish" when time runs out.
 ## OnGameWinner
