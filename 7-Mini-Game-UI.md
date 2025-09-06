@@ -1,14 +1,13 @@
-## MinGameManager*TimerUI
-There are two timer variants. One that displays time as a decimal number (float), and another that displays time as a whole number (integer).
-- File: [MiniGameManagerFloatTimerUI.cs](https://github.com/MohawkRaphaelT/mini-game-collection/blob/main/unity-project/mini-game-collection/Assets/Scripts/MiniGameManagerFloatTimerUI.cs)
-- File: [MiniGameManagerIntTimerUI.cs](https://github.com/MohawkRaphaelT/mini-game-collection/blob/main/unity-project/mini-game-collection/Assets/Scripts/MiniGameManagerIntTimerUI.cs)
+# Overview
+This page contains information about scripts which display key UI information during a mini game such as current mini game state, mini game winner/loser, and game time remaining.
 
-TODO DESCRIPTION
-
-## MiniGameManagerMessageUI 
+# MiniGameManagerMessageUI 
 File: [MiniGameManagerMessageUI.cs](https://github.com/MohawkRaphaelT/mini-game-collection/blob/main/unity-project/mini-game-collection/Assets/Scripts/MiniGameManagerMessageUI.cs)
 
 TODO DESCRIPTION
 
-## Enum: MiniGameManagerState
-[MiniGameManagerState.cs](https://github.com/MohawkRaphaelT/mini-game-collection/blob/main/unity-project/mini-game-collection/Assets/Scripts/MiniGameManagerState.cs)
+# MinGameManagerFloatTimerUI and MinGameManagerIntTimerUI 
+There are two timer variants.
+One that displays time as a decimal number (float) called [MiniGameManagerFloatTimerUI.cs](https://github.com/MohawkRaphaelT/mini-game-collection/blob/main/unity-project/mini-game-collection/Assets/Scripts/MiniGameManagerFloatTimerUI.cs) and another that displays time as a whole number (integer) [MiniGameManagerIntTimerUI.cs](https://github.com/MohawkRaphaelT/mini-game-collection/blob/main/unity-project/mini-game-collection/Assets/Scripts/MiniGameManagerIntTimerUI.cs).
+
+TODO DESCRIPTION
