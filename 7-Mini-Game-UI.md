@@ -8,7 +8,7 @@ The script will listen for game loop events from the Mini Game Manager and updat
 ## OnCountDown
 UI displays "3", "2", "1", then the specified countdown message in the `MiniGameManager.CountDownStartMessage` field (value in the inspector).
 ## OnGameEnd
-UI displays "Finish" when time runs out.
+UI displays "Finish!" when time runs out.
 ## OnGameWinner
 UI displays which player won or if the game was a tie. If an error text displays, it means no script set the winner. One of your scripts must assign the game winner via the `MiniGameManager.Winner` property.
 
