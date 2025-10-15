@@ -10,7 +10,7 @@ UI displays "3", "2", "1", then the specified countdown message in the `MiniGame
 ## OnGameEnd
 UI displays "Finish!" when time runs out.
 ## OnGameWinner
-UI displays which player won or if the game was a tie. If an error text displays, it means no script set the winner. One of your scripts must assign the game winner via the `MiniGameManager.Winner` property.
+UI displays which player won or if the game was a tie. If an error text displays, it means no script has set the winner. One of your scripts must assign the game winner via the `MiniGameManager.Winner` property before this time.
 
 # Mini Game Manager Timer UI
 There are two timer variants.
